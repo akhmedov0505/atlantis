@@ -56,3 +56,7 @@ header nav{position:fixed;inset:0;height:100dvh;background:var(--d);color:#fff;f
 @media(max-width:1000px){.dive section:first-child{min-height:100svh;align-items:flex-end;padding-bottom:9svh}.dive .top{padding-top:0}.dive section:first-child .t,.dive .top{text-shadow:none}.dive section:not(:first-child):not(.end) .w{margin:0;padding:60px 20px 26px;width:100%;background:linear-gradient(#0c3c4b00,#0c3c4bd9 34%)}.dive section:not(:first-child):not(.end){padding-bottom:0}.dive .t,.dive .r .t{text-shadow:none}.dep{top:92px;font-size:62px}}
 
 .wg .y{display:none}@media(max-width:1000px){.wg .x,.wg>span:first-child{display:none}.wg .y{display:block}.wg button{grid-row:var(--r);grid-column:var(--c)}.wg b.y{grid-row:var(--r);grid-column:1}.wg span.y{grid-row:1;grid-column:var(--c)}}
+/* Media refinements */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){a:has(>img),button:has(>img){transition:box-shadow .32s ease}a:has(>img):hover,button:has(>img):hover{box-shadow:0 9px 25px #15162215}}
+ .ar img{border-radius:50% 50% 48% 48% / 39% 39% 22% 22%}.ar{filter:drop-shadow(0 18px 29px #00344922)}
